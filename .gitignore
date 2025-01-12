@@ -1,0 +1,23 @@
+# R
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj.user
+*.Rproj
+.Rprofile
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 若不想把大型資料或報告上傳，可取消註解：
+# data/*.xlsx
+# report/*.pdf
